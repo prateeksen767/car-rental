@@ -1,0 +1,5 @@
+com/carrental/service/ReservationServiceTest.class
+com/carrental/service/ReservationServiceTest$CheckAvailabilityTests.class
+com/carrental/service/ReservationServiceTest$CancelReservationTests.class
+com/carrental/service/ReservationServiceTest$OverlapEdgeCaseTests.class
+com/carrental/service/ReservationServiceTest$MakeReservationTests.class
